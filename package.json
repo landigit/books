@@ -7,8 +7,8 @@
     "email": "hello@frappe.io"
   },
   "scripts": {
-    "dev": "node build/scripts/dev.mjs",
-    "build": "node build/scripts/build.mjs",
+    "dev": "node init && node build/scripts/dev.mjs",
+    "build": "node init && node build/scripts/build.mjs",
     "release": "scripts/publish-mac-arm.sh",
     "postinstall": "electron-rebuild",
     "postuninstall": "electron-rebuild",
